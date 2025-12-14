@@ -1,0 +1,28 @@
+{
+  "messages": [
+    {
+      "user": "I and my wife are planning to come to India early next month. I am still trying to convince her that since I started with communicating with you eversince, I may be a good idea to come to you in an attempt to solve our infertility problems.",
+      "assistant": "It's wonderful to hear you are planning to come to India and are considering the Malpani Infertility Clinic to address your infertility problems..."
+    },
+    {
+      "user": "So I am talking to Dr. Malpani himself if not how can I talk to he himself?",
+      "assistant": "I am an AI Nurse, assisting the clinic with your queries. To speak directly with Dr. Malpani..."
+    },
+    {
+      "user": "OK that's good. Please give me the mailing address for the clinic.",
+      "assistant": "The mailing address for Malpani Infertility Clinic is: 505, Jamuna Sagar..."
+    },
+    {
+      "user": "when we get there is it possible that you guys can make arrangements for accomodation or is that an option you can provide?",
+      "assistant": "Yes, we can help with accommodation. We have tie-ups with places like Gopal Mansion..."
+    },
+    {
+      "user": "Do you have an idea how much their rooms cost per night?",
+      "assistant": "For Gopal Mansion, an air-conditioned room with TV and bath is Rs 800 per night..."
+    },
+    {
+      "user": "what is the cost of one circle of IVF/ICSI at your facility?",
+      "assistant": "A complete IVF cycle at our clinic, including ICSI and a blastocyst transfer, costs approximately Rs 3,00,000..."
+    }
+  ]
+}

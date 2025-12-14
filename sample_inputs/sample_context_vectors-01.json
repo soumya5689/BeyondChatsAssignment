@@ -1,0 +1,46 @@
+{
+  "context_vectors": [
+    {
+      "id": 1,
+      "source_url": "https://www.drmalpani.com/knowledge-center/ivf/ivf-cost-in-mumbai",
+      "text": "A complete IVF cycle at Malpani Infertility Clinic costs Rs 3,00,000. This includes ICSI and a blastocyst transfer. Medicines cost about Rs 1,45,000 extra. Embryo freezing and storage costs Rs 70,000 per year. Thawing and transferring frozen embryos costs Rs 70,000.",
+      "tokens": 63
+    },
+    {
+      "id": 2,
+      "source_url": "https://www.drmalpani.com/about-us/hotels-near-the-clinic",
+      "text": "Hotels near the clinic: Gopal Mansion (subsidized, Rs 800 per night), Happy Home Hotel (single Rs 1400 / double Rs 2000), other options include Taj Mahal (luxury). Clinic provides information for local accommodation and inexpensive patient rooms.",
+      "tokens": 42
+    },
+    {
+      "id": 3,
+      "source_url": "https://www.drmalpani.com/contact-us",
+      "text": "Contact Malpani Infertility Clinic: WhatsApp +91 9867441589, Email info@drmalpani.com. Clinic address: 505 Jamuna Sagar, Near Colaba Bus Depot, Shahid Bhagat Singh Road, Colaba, Mumbai 400005.",
+      "tokens": 34
+    },
+    {
+      "id": 4,
+      "source_url": "https://www.drmalpani.com/knowledge-center/articles/what-you-need-to-know-about-ivf",
+      "text": "IVF logistics: out-of-town patients can start some investigations locally; need to stay ~7-15 days in Mumbai; about 4-6 clinic visits. No routine hospitalisation is required for IVF cycles.",
+      "tokens": 38
+    },
+    {
+      "id": 5,
+      "source_url": "https://www.drmalpani.com/knowledge-center/articles/ivf-patients-and-doctor-shopping",
+      "text": "Price vs value advice: many clinics advertise low initial prices and then add extras. Malpani Clinic provides package pricing to avoid hidden charges. There is no extra charge for ICSI in the standard IVF package.",
+      "tokens": 40
+    },
+    {
+      "id": 6,
+      "source_url": "https://www.drmalpani.com/knowledge-center/articles/patient-faqs",
+      "text": "Common FAQs: Q: How many visits required? ~4-6. Q: Is ICSI extra? No for standard package. Q: Do you accept international cards? Yes. Q: Can husband accompany? Yes, and sperm can be transported in a dry shipper if needed.",
+      "tokens": 46
+    },
+    {
+      "id": 7,
+      "source_url": "https://www.drmalpani.com/knowledge-center/articles/maximizing-your-ivf-success",
+      "text": "Success rates: younger women have higher success rates; clinics with better labs and protocols report higher blastocyst formation and pregnancy rates. Ask clinic for their success statistics.",
+      "tokens": 30
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "relevance_mean": 0.08712186785574175,
+    "relevance_max": 0.2214037213850238,
+    "completeness_score": 1.0,
+    "hallucination_rate": 0.16666666666666666,
+    "evaluation_latency_seconds": 0.0133,
+    "similarity_method": "bow"
+  },
+  "details": {
+    "user_text": "what is the cost of one circle of IVF/ICSI at your facility?",
+    "assistant_text": "A complete IVF cycle at our clinic, including ICSI and a blastocyst transfer, costs approximately Rs 3,00,000...",
+    "context_snippets_used": 7,
+    "relevance": {
+      "mean_similarity": 0.08712186785574175,
+      "max_similarity": 0.2214037213850238,
+      "all_scores": [
+        0.11072730647165328,
+        0.03892494720807615,
+        0.0,
+        0.2214037213850238,
+        0.16979054399120358,
+        0.06900655593423542,
+        0.0
+      ]
+    },
+    "completeness": {
+      "required_keywords": [
+        "IVF",
+        "ICSI",
+        "cost"
+      ],
+      "keywords_found": [
+        "IVF",
+        "ICSI",
+        "cost"
+      ],
+      "completeness_score": 1.0
+    },
+    "factual_support": {
+      "all_entities_extracted": [
+        "Rs 3",
+        "IVF",
+        "ICSI",
+        "Rs",
+        "complete",
+        "cycle",
+        "clinic",
+        "including",
+        "blastocyst",
+        "transfer",
+        "costs",
+        "approximately"
+      ],
+      "supported_entities": [
+        "Rs 3",
+        "IVF",
+        "ICSI",
+        "Rs",
+        "complete",
+        "cycle",
+        "clinic",
+        "blastocyst",
+        "transfer",
+        "costs"
+      ],
+      "unsupported_entities": [
+        "including",
+        "approximately"
+      ],
+      "hallucination_rate": 0.16666666666666666
+    }
+  }
+}
